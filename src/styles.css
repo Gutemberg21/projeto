@@ -1,0 +1,102 @@
+/* You can add global styles to this file, and also import other style files */
+
+* {
+    gap: 0;
+    margin: 0;
+}
+
+.orgsection{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 100px;
+    margin-top: 80px;
+}
+
+.orgcards {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+.titulo-princi{
+    font-size: 30px;
+    
+    color: rgb(0, 0, 0);
+}
+
+
+
+.card {
+    display: flex;
+    width: 300px;
+    height: 170px;
+ flex-direction: column;
+    border-radius: 15px;
+  box-shadow: 1px 1px 8px rgba(0, 0, 0, 0.2);
+   align-items: center;
+   justify-content: center;
+   background-color: rgba(196, 196, 196, 0.274);
+}
+
+.orgcompra{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
+ 
+ flex-direction: column;
+ 
+}
+
+.textocard {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+       height: 90px;
+ 
+}
+
+.produto {
+    font-size: 20px;
+}
+
+.btn {
+    display: flex;
+    background-color: rgb(71, 114, 255);
+    
+    color: aliceblue;
+    border-radius: 5px;
+    border: 1px;
+   cursor: pointer;
+   width: 270px;
+   height: 40px;
+   justify-content: center;
+   align-items: center;
+   font-size: 17px;
+    border: solid none;
+}
+
+.btn:hover {
+
+    background-color: rgb(183, 220, 253);
+    color: black;
+   
+}
+
+.descricao {
+    color: rgb(107, 107, 107);
+}
+
+.preco {
+    color: green;
+    font: bolder;
+    font-size: 20px;
+}
+
+.orgpreco {
+    padding: 3px;
+}
